@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Public pages are canonical on the corporate host while both hosts serve the shared application.
+Sitemap: https://www.kashyapadvisors.com/sitemap.xml
