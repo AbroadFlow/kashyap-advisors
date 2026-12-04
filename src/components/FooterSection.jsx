@@ -116,10 +116,10 @@ export default function FooterSection() {
               </div>
 
               <p className="text-blue-100 mb-6 leading-relaxed">
-                With over 2+ years of experience, we've helped 200+ students
-                achieve their dreams of studying abroad. Our expert and qualified team
-                provides comprehensive support from university selection to visa
-                approval and beyond.
+                Kashyap Advisors supports Nepali students with study-destination
+                research, university applications, scholarship information, and
+                visa-document preparation. Admissions, scholarships, and visa
+                decisions are made by the responsible institutions and authorities.
               </p>
 
               {/* Contact Info */}
@@ -253,24 +253,20 @@ export default function FooterSection() {
             {/* Awards/Certifications */}
             <div className="text-center lg:text-right">
               <h4 className="text-lg font-bold mb-6">
-                Certifications & Awards
+                Applicant Support
               </h4>
               <div className="flex flex-wrap justify-center lg:justify-end gap-4">
                 <div className="bg-blue-800 p-4 rounded-lg border border-blue-600">
-                  <div className="text-sm font-semibold"> Certified</div>
-                  <div className="text-xs text-blue-300">
-                    Certified Counserlors
-                  </div>
+                  <div className="text-sm font-semibold">Course Research</div>
+                  <div className="text-xs text-blue-300">Requirements vary by programme</div>
                 </div>
                 <div className="bg-blue-800 p-4 rounded-lg border border-blue-600">
-                  <div className="text-sm font-semibold">Government Certified</div>
-                  <div className="text-xs text-blue-300">
-                    MOE Approved
-                  </div>
+                  <div className="text-sm font-semibold">Application Guidance</div>
+                  <div className="text-xs text-blue-300">Institution-specific steps</div>
                 </div>
                 <div className="bg-blue-800 p-4 rounded-lg border border-blue-600">
-                  <div className="text-sm font-semibold">5 Star Rating</div>
-                  <div className="text-xs text-blue-300"> Reviews</div>
+                  <div className="text-sm font-semibold">Visa Preparation</div>
+                  <div className="text-xs text-blue-300">No outcome guarantee</div>
                 </div>
               </div>
             </div>

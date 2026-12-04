@@ -290,7 +290,7 @@ export default function TestimonialSection() {
             className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-blue-100 shadow-sm text-blue-700 text-sm font-semibold mb-5 hover:border-blue-300 transition-colors"
           >
             <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-            <span>@kashyapitaly • Verified Visa &amp; Admission Stories</span>
+            <span>@kashyapitaly • Student Visa &amp; Admission Stories</span>
             <ExternalLink size={13} className="text-blue-500" />
           </a>
 

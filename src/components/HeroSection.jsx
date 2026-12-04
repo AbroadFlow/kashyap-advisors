@@ -3,7 +3,6 @@
 import { useEffect, useState } from "react";
 import {
   ArrowRight,
-  Star,
   GraduationCap,
   Wallet,
   ShieldCheck,
@@ -16,18 +15,18 @@ import VisaPhotoFlow from "@/components/VisaPhotoFlow";
 const highlights = [
   {
     icon: GraduationCap,
-    title: "Tuition-Free Universities",
-    subtitle: "Italian public universities",
+    title: "University options",
+    subtitle: "Requirements and fees vary",
   },
   {
     icon: Wallet,
-    title: "DSU Scholarship",
-    subtitle: "Up to €8,200 / year",
+    title: "Scholarship guidance",
+    subtitle: "Check annual regional calls",
   },
   {
     icon: ShieldCheck,
-    title: "100% Visa Success",
-    subtitle: "End-to-end guidance",
+    title: "Visa preparation",
+    subtitle: "No outcome guarantee",
   },
 ];
 
@@ -59,30 +58,22 @@ export default function HeroSection() {
               className="h-5 w-5 rounded-full object-cover ring-1 ring-blue-200"
             />
             <span className="text-[11px] font-extrabold uppercase tracking-[0.12em] text-blue-900 sm:text-xs">
-              Nepal&apos;s #1 Consultancy for Italy
-            </span>
-            <span className="flex items-center gap-0.5 border-l border-blue-100 pl-2">
-              {[...Array(5)].map((_, index) => (
-                <Star
-                  key={index}
-                  size={13}
-                  className="fill-yellow-400 text-yellow-400"
-                />
-              ))}
+              Italy study guidance for Nepali students
             </span>
           </div>
 
           <h1 className="mb-7 text-balance text-4xl font-extrabold leading-[1.12] tracking-tight text-blue-900 [text-shadow:0_2px_20px_rgba(255,255,255,0.9)] sm:text-5xl lg:text-6xl">
-            The Best Consultancy for{" "}
+            Study in Italy with guidance from{" "}
             <span className="bg-gradient-to-r from-blue-600 via-indigo-600 to-blue-700 bg-clip-text text-transparent">
               Studying in Italy
             </span>
           </h1>
 
           <p className="mx-auto mb-9 max-w-2xl text-balance text-base font-medium leading-relaxed text-blue-800 [text-shadow:0_1px_12px_rgba(255,255,255,0.9)] sm:text-lg">
-            From tuition-free public universities to DSU scholarships and visa
-            approvals, Kashyap Advisors guides Nepali students through every
-            step of their Italy journey — from Kathmandu to campus.
+            Kashyap Advisors helps Nepali students research universities, prepare
+            applications, understand regional scholarship calls, and organize
+            visa documents. Requirements and decisions vary by institution and
+            the relevant public authority.
           </p>
 
           <div className="mx-auto mb-10 grid max-w-3xl gap-3 sm:grid-cols-3">

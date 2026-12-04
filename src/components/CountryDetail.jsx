@@ -288,18 +288,18 @@ export default function CountryDetail() {
             <div className="grid grid-cols-2 gap-4">
               <div className="bg-gradient-to-br from-blue-500 to-blue-600 rounded-3xl p-8 text-white transform rotate-2 hover:rotate-0 transition-transform duration-300">
                 <TrendingUp className="w-12 h-12 mb-4" />
-                <h3 className="text-3xl font-bold mb-2">Top Ranked</h3>
-                <p className="text-blue-100">Universities worldwide</p>
+                <h3 className="text-3xl font-bold mb-2">University options</h3>
+                <p className="text-blue-100">Review official course information</p>
               </div>
               <div className="bg-gradient-to-br from-green-500 to-green-600 rounded-3xl p-8 text-white transform -rotate-2 hover:rotate-0 transition-transform duration-300 mt-8">
                 <Heart className="w-12 h-12 mb-4" />
-                <h3 className="text-3xl font-bold mb-2">200+</h3>
-                <p className="text-green-100">Students placed</p>
+                <h3 className="text-3xl font-bold mb-2">Application planning</h3>
+                <p className="text-green-100">Course and document guidance</p>
               </div>
               <div className="bg-gradient-to-br from-purple-500 to-purple-600 rounded-3xl p-8 text-white transform rotate-1 hover:rotate-0 transition-transform duration-300 -mt-4">
                 <Award className="w-12 h-12 mb-4" />
-                <h3 className="text-3xl font-bold mb-2">100%</h3>
-                <p className="text-purple-100">Success rate</p>
+                <h3 className="text-3xl font-bold mb-2">Official decisions</h3>
+                <p className="text-purple-100">Made by institutions and authorities</p>
               </div>
               <div className="bg-gradient-to-br from-orange-500 to-orange-600 rounded-3xl p-8 text-white transform -rotate-1 hover:rotate-0 transition-transform duration-300 mt-4">
                 <MapPin className="w-12 h-12 mb-4" />
@@ -368,7 +368,7 @@ export default function CountryDetail() {
                         </h4>
                         <div className="flex items-center space-x-2 text-sm text-gray-600">
                           <Star className="w-4 h-4 text-yellow-500 fill-yellow-500" />
-                          <span>Top Ranked Institution</span>
+                          <span>University information</span>
                         </div>
                       </div>
                     </div>
