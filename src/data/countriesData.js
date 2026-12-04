@@ -24,20 +24,20 @@ export const countriesData = {
     tagline: "Experience Renaissance and Innovation",
     image: italyImg,
     description:
-      "Italy offers a unique blend of world-class education, rich cultural heritage, and affordable living costs. Study in the heart of Europe with access to some of the oldest and most prestigious universities in the world.",
+      "Italy offers higher-education programmes across public and private institutions. Tuition, admissions requirements, scholarships, and post-study rules vary by institution, region, programme, and academic year.",
     highlights: [
       "World-renowned universities",
       "Rich cultural heritage",
-      "Affordable tuition fees",
-      "Post-study work opportunities",
+      "Tuition and fees vary by programme",
+      "Check current post-study rules",
     ],
     stats: {
-      universities: "95+",
-      cost: "€0/year",
-      duration: "3-5 years",
-      scholarships: "Available",
-      students: "200,000+ International",
-      language: "Italian/English",
+      universities: "Course-specific",
+      cost: "Varies by institution",
+      duration: "Programme-specific",
+      scholarships: "Check annual calls",
+      students: "See official statistics",
+      language: "Check course details",
     },
     topUniversities: [
       "University of Bologna",
@@ -65,14 +65,14 @@ export const countriesData = {
 
     academicRequirements: {
       undergraduate: [
-        "Minimum 55% in high school",
-        "IELTS 5.5+",
-        "Relevant academic background",
+        "Qualification and grades set by the university and programme",
+        "Language evidence set by the course",
+        "Check any programme-specific test or subject requirements",
       ],
       postgraduate: [
-        "Bachelor degree with minimum 55%",
-        "IELTS 6.0+",
-        "Relevant subject specialization",
+        "Qualification and grades set by the university and programme",
+        "Language evidence set by the course",
+        "Check subject prerequisites and programme-specific selection rules",
       ],
     },
 
