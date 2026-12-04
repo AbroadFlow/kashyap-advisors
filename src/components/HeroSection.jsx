@@ -8,7 +8,7 @@ import {
   Image as ImageIcon,
 } from "lucide-react";
 
-import italyFlag from "@/assets/flags/it.webp";
+import { countryImageSources } from "@/data/countryImageSources";
 import VisaPhotoFlow from "@/components/VisaPhotoFlow";
 
 const highlights = [
@@ -44,9 +44,16 @@ export default function HeroSection() {
         <div className="mx-auto max-w-4xl text-center">
           <div className="mb-7 inline-flex flex-wrap items-center justify-center gap-2 rounded-full border border-blue-100 bg-white/95 px-4 py-2 shadow-sm">
             <img
-              src={italyFlag}
+              src={countryImageSources.italy.flag}
+              srcSet={countryImageSources.italy.flagSrcSet}
+              sizes="20px"
               alt="Italy flag"
               className="h-5 w-5 rounded-full object-cover ring-1 ring-blue-200"
+              width={countryImageSources.italy.flagWidth}
+              height={countryImageSources.italy.flagHeight}
+              loading="eager"
+              fetchPriority="low"
+              decoding="async"
             />
             <span className="text-[11px] font-extrabold uppercase tracking-[0.12em] text-blue-900 sm:text-xs">
               Italy study guidance for Nepali students

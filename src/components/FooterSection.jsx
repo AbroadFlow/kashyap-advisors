@@ -101,10 +101,15 @@ export default function FooterSection() {
               <div className="flex flex-col items-center mb-6">
                 <div className="flex-shrink-0">
               <img
-                src="/kasyap_advisors.png"
+                src="/images/brand/kashyap-advisors-128.webp"
+                srcSet="/images/brand/kashyap-advisors-128.webp 128w, /images/brand/kashyap-advisors-256.webp 256w"
+                sizes="120px"
                 alt="Kashyap Advisors Logo"
                 className="h-30 w-30 rounded-lg object-cover"
+                width={128}
+                height={126}
                 loading="lazy"
+                decoding="async"
               />
             </div>
                 <div>

@@ -143,8 +143,15 @@ export default function CountryDetail() {
         >
           <img
             src={countryData.image}
+            srcSet={countryData.imageSrcSet}
+            sizes="100vw"
             alt={countryData.name}
             className="w-full h-full object-cover scale-110"
+            width={countryData.imageWidth}
+            height={countryData.imageHeight}
+            loading="eager"
+            fetchPriority="high"
+            decoding="async"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-black/80"></div>
         </div>
@@ -161,8 +168,15 @@ export default function CountryDetail() {
                 <div className="absolute inset-0 bg-white/30 blur-3xl rounded-full"></div>
                 <img
                   src={countryData.flag}
+                  srcSet={countryData.flagSrcSet}
+                  sizes="(min-width: 768px) 160px, 128px"
                   alt={`${countryData.name} flag`}
                   className="relative w-32 h-32 md:w-40 md:h-40 object-contain rounded-2xl shadow-2xl  transform hover:scale-110 transition-transform duration-300"
+                  width={countryData.flagWidth}
+                  height={countryData.flagHeight}
+                  loading="eager"
+                  fetchPriority="low"
+                  decoding="async"
                 />
               </div>
             </div>

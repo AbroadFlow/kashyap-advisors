@@ -18,23 +18,7 @@ import {
 } from "@/components/ui/carousel";
 import Autoplay from "embla-carousel-autoplay";
 
-import italyImg from "@/assets/italy.avif";
-import ukImg from "@/assets/uk.avif";
-import georgiaImg from "@/assets/georgia.avif";
-import maltaImg from "@/assets/malta.avif";
-import netherlandImg from "@/assets/netherlands.webp";
-import germanyImg from "@/assets/germany.avif";
-import cyprusImg from "@/assets/cyprus.avif";
-import austriaImg from "@/assets/austria.avif";
-
-import cyprusFlag from "@/assets/flags/cy.webp";
-import germanyFlag from "@/assets/flags/de.webp";
-import ukFlag from "@/assets/flags/gb.webp";
-import georgiaFlag from "@/assets/flags/ge.webp";
-import italyFlag from "@/assets/flags/it.webp";
-import maltaFlag from "@/assets/flags/mt.webp";
-import netherlandFlag from "@/assets/flags/nl.webp";
-import austriaFlag from "@/assets/flags/at.webp";
+import { countryImageSources } from "@/data/countryImageSources";
 
 // react bits
 import CurvedLoop from "@/components/ui/CurvedLoop";
@@ -78,9 +62,8 @@ export default function CountriesSection() {
   const countries = [
     {
       name: "Italy",
-      flag: italyFlag,
+      ...countryImageSources.italy,
       tagline: "Experience Renaissance and Innovation",
-      image: italyImg,
       highlights: [
         "World-renowned universities",
         "Rich cultural heritage",
@@ -98,9 +81,8 @@ export default function CountriesSection() {
     },
     {
       name: "Malta",
-      flag: maltaFlag,
+      ...countryImageSources.malta,
       tagline: "Study options in Malta",
-      image: maltaImg,
       highlights: [
         "English-taught programs",
         "Programme and fee options vary",
@@ -118,9 +100,8 @@ export default function CountriesSection() {
     },
     {
       name: "Georgia",
-      flag: georgiaFlag,
+      ...countryImageSources.georgia,
       tagline: "Where East Meets West",
-      image: georgiaImg,
       highlights: [
         "Admissions criteria vary",
         "Fees vary by programme",
@@ -138,9 +119,8 @@ export default function CountriesSection() {
     },
     {
       name: "UK",
-      flag: ukFlag,
+      ...countryImageSources.uk,
       tagline: "Home to world-leading universities",
-      image: ukImg,
       highlights: [
         "Globally recognized degrees",
         "Vibrant multicultural environment",
@@ -158,9 +138,8 @@ export default function CountriesSection() {
     },
     {
       name: "Netherlands",
-      flag: netherlandFlag,
+      ...countryImageSources.netherlands,
       tagline: "Innovative education in the heart of Europe",
-      image: netherlandImg,
       highlights: [
         "Research and programme options",
         "Wide range of English-taught programs",
@@ -179,9 +158,8 @@ export default function CountriesSection() {
 
     {
       name: "Germany",
-      flag: germanyFlag,
+      ...countryImageSources.germany,
       tagline: "Explore study options in Germany",
-      image: germanyImg,
       highlights: [
         "Fees vary by institution and programme",
         "Engineering and technology course options",
@@ -200,9 +178,8 @@ export default function CountriesSection() {
     },
     {
       name: "Cyprus",
-      flag: cyprusFlag,
+      ...countryImageSources.cyprus,
       tagline: "Mediterranean education with European standards",
-      image: cyprusImg,
       highlights: [
         "English-taught programs",
         "Tuition varies by programme",
@@ -220,9 +197,8 @@ export default function CountriesSection() {
     },
     {
       name: "Austria",
-      flag: austriaFlag,
+      ...countryImageSources.austria,
       tagline: "Alpine education with a rich cultural heritage",
-      image: austriaImg,
       highlights: [
         "Tuition and fees vary by programme",
         "Language requirements vary by course",
@@ -344,9 +320,15 @@ export default function CountriesSection() {
                           {/* Background Image */}
                           <div className="absolute inset-0">
                             <img
-                              src={country.image}
+                              src={country.cardImage}
+                              srcSet={country.imageSrcSet}
+                              sizes="(min-width: 1280px) 405px, (min-width: 1024px) calc(33.333vw - 21px), (min-width: 640px) calc(50vw - 24px), calc(100vw - 32px)"
                               alt={`${country.name} landscape`}
                               className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                              width={country.imageWidth}
+                              height={country.imageHeight}
+                              loading="lazy"
+                              decoding="async"
                             />
                             <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
                           </div>
@@ -358,8 +340,14 @@ export default function CountriesSection() {
                               <div className="w-14 h-14 md:w-16 md:h-16">
                                 <img
                                   src={country.flag}
+                                  srcSet={country.flagSrcSet}
+                                  sizes="(min-width: 768px) 64px, 56px"
                                   alt={`${country.name} flag`}
                                   className="w-full h-full object-cover rounded-full shadow-md ring-2 ring-white"
+                                  width={country.flagWidth}
+                                  height={country.flagHeight}
+                                  loading="lazy"
+                                  decoding="async"
                                 />
                               </div>
 

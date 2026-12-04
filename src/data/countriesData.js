@@ -1,28 +1,11 @@
-import italyImg from "@/assets/italy.avif";
-import ukImg from "@/assets/uk.avif";
-import georgiaImg from "@/assets/georgia.avif";
-import maltaImg from "@/assets/malta.avif";
-import netherlandImg from "@/assets/netherlands.webp";
-import germanyImg from "@/assets/germany.avif";
-import cyprusImg from "@/assets/cyprus.avif";
-import austriaImg from "@/assets/austria.avif";
-
-import cyprusFlag from "@/assets/flags/cy.webp";
-import germanyFlag from "@/assets/flags/de.webp";
-import ukFlag from "@/assets/flags/gb.webp";
-import georgiaFlag from "@/assets/flags/ge.webp";
-import italyFlag from "@/assets/flags/it.webp";
-import maltaFlag from "@/assets/flags/mt.webp";
-import netherlandFlag from "@/assets/flags/nl.webp";
-import austriaFlag from "@/assets/flags/at.webp";
+import { countryImageSources } from "@/data/countryImageSources";
 
 export const countriesData = {
 
   italy: {
     name: "Italy",
-    flag: italyFlag,
+    ...countryImageSources.italy,
     tagline: "Experience Renaissance and Innovation",
-    image: italyImg,
     description:
       "Italy offers higher-education programmes across public and private institutions. Tuition, admissions requirements, scholarships, and post-study rules vary by institution, region, programme, and academic year.",
     highlights: [
@@ -82,9 +65,8 @@ export const countriesData = {
 
   malta: {
     name: "Malta",
-    flag: maltaFlag,
+    ...countryImageSources.malta,
     tagline: "Island Paradise Meets Quality Education",
-    image: maltaImg,
     description:
       "Malta is an English-speaking Mediterranean island nation offering EU-recognized degrees, beautiful climate, and a growing tech and business ecosystem. Perfect for international students seeking island life with European opportunities.",
     highlights: [
@@ -143,9 +125,8 @@ export const countriesData = {
 
   georgia: {
     name: "Georgia",
-    flag: georgiaFlag,
+    ...countryImageSources.georgia,
     tagline: "Where East Meets West",
-    image: georgiaImg,
     description:
       "Georgia is emerging as a top destination for international students with its very affordable tuition fees, no entrance exams, and strategic location between Europe and Asia. Experience ancient culture with modern education.",
     highlights: [
@@ -204,9 +185,8 @@ export const countriesData = {
 
   uk: {
     name: "UK",
-    flag: ukFlag,
+    ...countryImageSources.uk,
     tagline: "Home to world-leading universities",
-    image: ukImg,
     description:
       "The United Kingdom is home to some of the world's most prestigious universities with centuries of academic excellence. Study in a multicultural environment with globally recognized degrees and excellent post-study work opportunities.",
     highlights: [
@@ -269,9 +249,8 @@ export const countriesData = {
 
   netherlands: {
     name: "Netherlands",
-    flag: netherlandFlag,
+    ...countryImageSources.netherlands,
     tagline: "Innovative education in the heart of Europe",
-    image: netherlandImg,
     description:
       "The Netherlands offers world-class education with a focus on innovation and international collaboration. Study in English-taught programs at top-ranked universities in one of Europe's most livable countries.",
     highlights: [
@@ -331,9 +310,8 @@ export const countriesData = {
 
   germany: {
     name: "Germany",
-    flag: germanyFlag,
+    ...countryImageSources.germany,
     tagline: "World-class education with affordable tuition",
-    image: germanyImg,
     description:
       "Germany is renowned for tuition-free education at public universities, strong engineering programs, and excellent industry connections. Study in the heart of Europe's strongest economy.",
     highlights: [
@@ -394,9 +372,8 @@ export const countriesData = {
 
   cyprus: {
     name: "Cyprus",
-    flag: cyprusFlag,
+    ...countryImageSources.cyprus,
     tagline: "Mediterranean education with European standards",
-    image: cyprusImg,
     description:
       "Cyprus offers affordable EU-recognized education in a beautiful Mediterranean setting. Enjoy English-taught programs, warm climate, and a safe, welcoming environment for international students.",
     highlights: [
@@ -456,9 +433,8 @@ export const countriesData = {
 
   austria: {
     name: "Austria",
-    flag: austriaFlag,
+    ...countryImageSources.austria,
     tagline: "High-quality education in the heart of Europe",
-    image: austriaImg,
     description:
       "Austria offers world-class education with strong research opportunities in a safe and culturally rich European environment. Enjoy programs in English and German, and explore a country known for its history, music, and innovation.",
     highlights: [
