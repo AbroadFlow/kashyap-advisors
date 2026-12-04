@@ -8,6 +8,9 @@ import { createServer } from 'vite'
 
 const root = fileURLToPath(new URL('..', import.meta.url))
 const dist = path.join(root, 'dist')
+// The current build contains the same public page set for both hosts. Until the
+// Italy host has distinct page content, consolidate each URL to its matching
+// path on the corporate host rather than pointing every URL at the homepage.
 const canonicalOrigin = 'https://www.kashyapadvisors.com'
 const htmlTemplate = await readFile(path.join(dist, 'index.html'), 'utf8')
 const vite = await createServer({
@@ -119,6 +122,18 @@ try {
 
     await mkdir(path.dirname(outputPath), { recursive: true })
     await writeFile(outputPath, document)
+  }
+
+  for (const route of routes) {
+    const outputPath = route.path === '/'
+      ? path.join(dist, 'index.html')
+      : path.join(dist, route.path, 'index.html')
+    const html = await readFile(outputPath, 'utf8')
+    const canonicalTags = [...html.matchAll(/<link\s+rel="canonical"\s+href="([^"]+)"\s*\/?\s*>/g)]
+    const expectedCanonical = `${canonicalOrigin}${normalizePath(route.path)}`
+    if (canonicalTags.length !== 1 || canonicalTags[0][1] !== expectedCanonical) {
+      throw new Error(`Expected one canonical ${expectedCanonical} in ${outputPath}`)
+    }
   }
 
   const sitemapEntries = routes.map(({ path: routePath }) => {
