@@ -79,9 +79,15 @@ try {
       title: `Study in ${country.name} | Kashyap Advisors`,
       description: country.description,
     })),
+    { path: '/guides/italy/', staticPage: true },
+    { path: '/guides/italy/apply-from-nepal/', staticPage: true },
+    { path: '/guides/italy/student-visa-from-nepal/', staticPage: true },
+    { path: '/guides/italy/dsu-scholarships/', staticPage: true },
   ]
 
   for (const route of routes) {
+    if (route.staticPage) continue
+
     const canonical = `${canonicalOrigin}${normalizePath(route.path)}`
     const title = escapeHtml(route.title)
     const description = escapeHtml(route.description)
